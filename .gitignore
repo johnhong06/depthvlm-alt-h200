@@ -1,0 +1,7 @@
+.work/
+results/
+__pycache__/
+*.pyc
+# 로컬 전용 문서 (저장소에 올리지 않는다)
+CLAUDE.md
+NOTES.md

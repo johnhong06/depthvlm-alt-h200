@@ -1,0 +1,244 @@
+{
+ "alt_meta": {
+  "runs": [
+   "smoke",
+   "lr",
+   "run"
+  ],
+  "parts": [
+   {
+    "file": "alt_meta_00.tar",
+    "size": 6604800,
+    "sha256": "8ece0e82be7d54f287ccd2f6f00869f949932f057fc472e5c05182c40d026a23",
+    "n_files": 5
+   }
+  ],
+  "n_files": 5,
+  "bytes": 6594845
+ },
+ "alt_smoke": {
+  "runs": [
+   "smoke"
+  ],
+  "parts": [
+   {
+    "file": "alt_smoke_00.tar",
+    "size": 185077760,
+    "sha256": "7fb3e05c519f24042d7654f2bcac997081174c4accd06c8491c25d6d830a9d70",
+    "n_files": 2974
+   }
+  ],
+  "n_files": 2974,
+  "bytes": 182729908
+ },
+ "alt_lr": {
+  "runs": [
+   "lr"
+  ],
+  "parts": [
+   {
+    "file": "alt_lr_00.tar",
+    "size": 4416696320,
+    "sha256": "130bdbbd095acc2e984a363b81f6d0a4f42a0df5fad5794b3d49645ec47a2a17",
+    "n_files": 73334
+   }
+  ],
+  "n_files": 73334,
+  "bytes": 4359661859
+ },
+ "alt_val": {
+  "runs": [
+   "lr",
+   "run"
+  ],
+  "parts": [
+   {
+    "file": "alt_val_00.tar",
+    "size": 326666240,
+    "sha256": "8e8ef5d3fc30c216a34e7218ab6f7c915f7b602bb9d7269a8d9352725b0357be",
+    "n_files": 1400
+   }
+  ],
+  "n_files": 1400,
+  "bytes": 325371774
+ },
+ "alt_m8": {
+  "runs": [
+   "run"
+  ],
+  "parts": [
+   {
+    "file": "alt_m8_00.tar",
+    "size": 7955793920,
+    "sha256": "822f7d66566356013201b0edc71f3f9d15d0810c4a29b8858c50ea7ed8856624",
+    "n_files": 147359
+   },
+   {
+    "file": "alt_m8_01.tar",
+    "size": 3697848320,
+    "sha256": "8ff647a18e726a00a331ebbda05cf3a23258b6b5706ad0122d8f1e830aa503f7",
+    "n_files": 68639
+   }
+  ],
+  "n_files": 215998,
+  "bytes": 11497232556
+ },
+ "alt_gt16": {
+  "runs": [
+   "run"
+  ],
+  "parts": [
+   {
+    "file": "alt_gt16_00.tar",
+    "size": 313292800,
+    "sha256": "a221fa718486419d8207c21603fbde820224f6bcc0a805ef26dfcc1d151843ff",
+    "n_files": 16634
+   }
+  ],
+  "n_files": 16634,
+  "bytes": 302436244
+ },
+ "meta": {
+  "runs": [
+   "smoke",
+   "lr",
+   "run"
+  ],
+  "parts": [
+   {
+    "file": "meta_00.tar",
+    "size": 114432000,
+    "sha256": "0095ea97b96e4176a0acddce00311d88f58f94cc67dba5dcade4d9008eb50abf",
+    "n_files": 17
+   }
+  ],
+  "n_files": 17,
+  "bytes": 114415943
+ },
+ "lab_img": {
+  "runs": [
+   "run"
+  ],
+  "parts": [
+   {
+    "file": "lab_img_00.tar",
+    "size": 8014069760,
+    "sha256": "bec7284d2f4cdc24d5d951e156addedd90cba12a59dbaa75f2ec74eb8a45a8f0",
+    "n_files": 30999
+   },
+   {
+    "file": "lab_img_01.tar",
+    "size": 7992698880,
+    "sha256": "60da275fe7f5cbe47327e7a863f9b99acf16d51fb41c0c888fbd5feb7d895ebc",
+    "n_files": 28056
+   },
+   {
+    "file": "lab_img_02.tar",
+    "size": 7993702400,
+    "sha256": "485be0fea86672450642647711ecd02d051fba08d4be2dd1f1fb126e76966c7c",
+    "n_files": 23463
+   },
+   {
+    "file": "lab_img_03.tar",
+    "size": 7994081280,
+    "sha256": "36d1179d93c7cf2c028c9bd4f8a4ca97913833b1a3f76a68a5067317a5c72176",
+    "n_files": 35236
+   },
+   {
+    "file": "lab_img_04.tar",
+    "size": 1851596800,
+    "sha256": "274d8d6cf462b4127a0d0a6e4b021d07e4e2bcf5d87968a13b71d1a83cc69a49",
+    "n_files": 6879
+   }
+  ],
+  "n_files": 124633,
+  "bytes": 33724913344
+ },
+ "lab_d113": {
+  "runs": [
+   "run"
+  ],
+  "parts": [
+   {
+    "file": "lab_d113_00.tar",
+    "size": 6864117760,
+    "sha256": "fffc2a3cbc75c067c235a25e4136d458cde7b36641f8ef1cc14bc3aaff5e351b",
+    "n_files": 249266
+   }
+  ],
+  "n_files": 249266,
+  "bytes": 6655297888
+ },
+ "lab_gt16": {
+  "runs": [
+   "run"
+  ],
+  "parts": [
+   {
+    "file": "lab_gt16_00.tar",
+    "size": 2036828160,
+    "sha256": "f0da29eb602ccc15210437cf6417bd6e39f3d28730f1e539dc9efd552dd55761",
+    "n_files": 107999
+   }
+  ],
+  "n_files": 107999,
+  "bytes": 1966431206
+ },
+ "lab_gt8_l1": {
+  "runs": [
+   "run"
+  ],
+  "parts": [
+   {
+    "file": "lab_gt8_l1_00.tar",
+    "size": 7775918080,
+    "sha256": "686bc1ed9e5f5e8d1f70454f5b51cc3559c344e4f4e94640bed2519ec88d9a0a",
+    "n_files": 107999
+   }
+  ],
+  "n_files": 107999,
+  "bytes": 7706966294
+ },
+ "lab_gt8_l2": {
+  "runs": [
+   "run"
+  ],
+  "parts": [
+   {
+    "file": "lab_gt8_l2_00.tar",
+    "size": 1195909120,
+    "sha256": "491b55f9f587fa18caa87e201f42d29e8f6593eec6f4b27bb5a02b824cd24683",
+    "n_files": 16634
+   }
+  ],
+  "n_files": 16634,
+  "bytes": 1185292996
+ },
+ "unl_a": {
+  "runs": [
+   "run"
+  ],
+  "parts": [
+   {
+    "file": "unl_a_00.tar",
+    "size": 7967170560,
+    "sha256": "9fa3ec2c45df809ec2ee8f260356fae76a53b684c8289b11e654204b7c6e9037",
+    "n_files": 127885
+   },
+   {
+    "file": "unl_a_01.tar",
+    "size": 7961333760,
+    "sha256": "0f795d19093401d4eb7927f20731ff2c1527c5f1674d316381f96f019860eb66",
+    "n_files": 149553
+   },
+   {
+    "file": "unl_a_02.tar",
+    "size": 6189127680,
+    "sha256": "dc8b60a7b489d22e171af47f80e47f3d0dbfe197e9925848954fabf58517daa9",
+    "n_files": 470360
+   }
+  ],
+  "n_files": 747798,
+  "bytes": 21535850262
+ }
+}
